@@ -40,3 +40,6 @@ For questions, feedback, or partnerships:
 ---
 
 *Double JumpX is currently in development. More updates coming soon.*
+<p>
+<a href="privacy.html">Privacy Policy</a>
+</p>
